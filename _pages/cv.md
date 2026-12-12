@@ -30,7 +30,7 @@ redirect_from:
 ## Publications
 
 <ul>
-  {% assign sorted_publications = site.publications | sort: 'order' | reverse %}
+  {% assign sorted_publications = site.publications | sort: 'order' %}
   {% for post in sorted_publications %}
     {% include archive-single-cv.html %}
   {% endfor %}
